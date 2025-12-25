@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lil Nabil Music Site</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+<header>
+  <img src="images/logo.jpg" alt="Lil Nabil Logo" height="50px">
+  <h1>Lil Nabil</h1>
+</header>
+
+<!-- Home Page -->
+<section id="home" class="page active">
+  <h1>Welcome to Lil Nabil's Music World</h1>
+  <p>Discover the latest tracks, watch live performances, and hire Lil Nabil for your next event.</p>
+  <div class="home-cta">
+    <a class="cta-btn" href="https://wa.me/2349071962762" target="_blank">Book a Live Performance</a>
+  </div>
+</section>
+
+<!-- Music Page -->
+<section id="music" class="page">
+  <h1>Music Library</h1>
+  <div id="playlist"></div>
+
+  <!-- Player -->
+  <div id="player">
+    <div class="player-bg"></div>
+    <div class="player-content">
+      <div id="swipeHint"></div>
+      <i id="closePlayer" class="fa-solid fa-xmark"></i>
+      <img id="coverImg" src="" alt="Song Cover">
+      <div id="nowTitle">Select a song</div>
+      <div id="nowArtist"></div>
+      <input type="range" id="progress" value="0">
+      <div id="controls">
+        <i id="prevBtn" class="fa-solid fa-backward"></i>
+        <i id="playBtn" class="fa-solid fa-play"></i>
+        <i id="nextBtn" class="fa-solid fa-forward"></i>
+        <i id="loopBtn" class="fa-solid fa-repeat"></i>
+        <i id="shuffleBtn" class="fa-solid fa-shuffle"></i>
+        <a id="downloadBtn" class="cta-btn" href="#" download>Download</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- About Page -->
+<section id="about" class="page">
+  <h1>About Lil Nabil</h1>
+  <div class="about-cta">
+    <a class="cta-btn" href="https://wa.me/2349071962762" target="_blank">Hire the Artist</a>
+  </div>
+  <p><strong>Full Name:</strong> Abdulkadir Nabil Lamido</p>
+  <p><strong>Location:</strong> Kaduna, Nigeria</p>
+  <p>Lil Nabil is a young emerging Nigerian artist. His music combines emotion, street-style rhythms, and authentic lyrics. He has performed at multiple concerts and continues to grow his presence on platforms like Audiomack and YouTube.</p>
+</section>
+
+<!-- Contact Page -->
+<section id="contact" class="page">
+  <h1>Contact Lil Nabil</h1>
+  <div class="social-icons">
+    <a href="https://wa.me/2349071962762" target="_blank"><i class="fa-brands fa-whatsapp fa-3x"></i></a>
+    <a href="https://www.instagram.com/official_lilnabil" target="_blank"><i class="fa-brands fa-instagram fa-3x"></i></a>
+    <a href="https://www.tiktok.com/@lil.nabil73" target="_blank"><i class="fa-brands fa-tiktok fa-3x"></i></a>
+    <a href="https://audiomack.com/LilNabil" target="_blank"><i class="fa-brands fa-audiomack fa-3x"></i></a>
+    <a href="https://youtube.com/@lilnabil-l4w" target="_blank"><i class="fa-brands fa-youtube fa-3x"></i></a>
+  </div>
+  <div class="developer-contact">
+    <a class="cta-btn" href="https://wa.me/2349134744223" target="_blank">Contact the Developer</a>
+  </div>
+</section>
+
+<!-- Bottom Nav -->
+<nav class="bottom-nav">
+  <button onclick="showPage('home')">Home</button>
+  <button onclick="showPage('music')">Music</button>
+  <button onclick="showPage('about')">About</button>
+  <button onclick="showPage('contact')">Contact</button>
+</nav>
+
+<script src="script.js"></script>
+</body>
+</html>

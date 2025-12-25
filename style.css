@@ -1,0 +1,226 @@
+/* ------------------- General ------------------- */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #0f0f0f;
+  color: white;
+  padding-bottom: 70px; /* space for bottom nav */
+}
+
+h1, h2, h3, p {
+  margin: 10px 20px;
+}
+
+/* ------------------- Pages ------------------- */
+.page {
+  display: none;
+  padding: 20px;
+}
+
+.page.active {
+  display: block;
+}
+
+/* ------------------- Header ------------------- */
+header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  padding: 10px;
+  background: #161616;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+header img {
+  height: 50px;
+}
+
+/* ------------------- Bottom Nav ------------------- */
+.bottom-nav {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  display: flex;
+  border-top: 1px solid #333;
+  background: #161616;
+  z-index: 100;
+}
+
+.bottom-nav button {
+  flex: 1;
+  padding: 15px 0;
+  border: none;
+  background: none;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.bottom-nav button:hover {
+  background: #222;
+}
+
+/* ------------------- CTA Buttons ------------------- */
+.cta-btn {
+  display: inline-block;
+  margin: 20px auto;
+  padding: 16px 40px;
+  font-size: 20px;
+  font-weight: bold;
+  color: white;
+  text-decoration: none;
+  border-radius: 12px;
+  background-color: #0d47a1;
+  box-shadow: 0 0 10px #0d47a1, 0 0 20px #0d47a1, 0 0 30px #0d47a1;
+  transition: all 0.3s ease-in-out;
+}
+
+.cta-btn:hover {
+  background-color: #2196f3;
+  box-shadow: 0 0 20px #2196f3, 0 0 40px #2196f3, 0 0 60px #2196f3;
+  transform: scale(1.05);
+  cursor: pointer;
+}
+
+/* ------------------- Social Icons ------------------- */
+.social-icons {
+  display: flex;
+  gap: 25px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin: 20px 0;
+}
+
+.social-icons a {
+  color: white;
+  transition: transform 0.3s, color 0.3s;
+}
+
+.social-icons a:hover {
+  color: #2196f3;
+  transform: scale(1.2);
+}
+
+/* ------------------- Music Player ------------------- */
+#player {
+  position: fixed;
+  bottom: -100%;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 999;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: bottom 0.5s ease-in-out;
+  background: rgba(0,0,0,0.85);
+}
+
+#player.show {
+  bottom: 0;
+}
+
+.player-bg {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center;
+  filter: blur(25px) brightness(0.3);
+  z-index: -1;
+}
+
+.player-content {
+  width: 100%;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px;
+}
+
+#coverImg {
+  width: 70%;
+  max-width: 300px;
+  border-radius: 16px;
+  object-fit: cover;
+  margin-top: 50px;
+}
+
+#nowTitle {
+  font-size: 26px;
+  font-weight: bold;
+  text-align: center;
+  margin-top: 20px;
+}
+
+#nowArtist {
+  font-size: 18px;
+  color: #ccc;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+#controls {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  margin-bottom: 40px;
+  flex-wrap: wrap;
+}
+
+#controls i, #controls a {
+  font-size: 28px;
+  cursor: pointer;
+}
+
+#progress {
+  width: 90%;
+  margin: 10px 0;
+}
+
+/* Swipe Hint & Close */
+#swipeHint {
+  position: absolute;
+  top: 10px;
+  width: 50px;
+  height: 5px;
+  background: #ffffff80;
+  border-radius: 3px;
+}
+
+#closePlayer {
+  position: absolute;
+  top: 15px;
+  right: 20px;
+  font-size: 26px;
+  color: white;
+  cursor: pointer;
+}
+
+/* Playlist */
+#playlist .song {
+  padding: 12px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  background: #1c1c1c;
+  cursor: pointer;
+}
+
+#playlist .song.active {
+  background: #2e7d32;
+}
+
+/* Responsive Text */
+@media (max-width: 600px) {
+  #coverImg {
+    width: 90%;
+  }
+  .cta-btn {
+    font-size: 18px;
+    padding: 14px 32px;
+  }
+}c
